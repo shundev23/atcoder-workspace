@@ -1,0 +1,15 @@
+# .gitignore
+
+# 実行ファイル（Goのビルド成果物）
+*.exe
+*.exe~
+*.out
+*.test
+
+# エディタおよびOS固有のファイル
+.DS_Store
+.idea/
+.vscode/
+
+# 依存関係のキャッシュ等
+vendor/
